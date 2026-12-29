@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventBook</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>EventBook</h1>
+            <p>Manage your events easily</p>
+        </header>
+
+        <section class="form-section">
+
+            <h2>Create New Event</h2>
+
+            <form id="event-form">
+
+                <div class="form-group">
+                    <label for="title">Event Title</label>
+                    <input type="text" id="title"
+                        placeholder="Enter event title" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <input type="text" id="description"
+                        placeholder="Enter event description" />
+                </div>
+
+                <div class="form-group">
+                    <label for="venue">Venue</label>
+                    <input type="text" id="venue"
+                        placeholder="Enter venue" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="total-seats">Total Seats</label>
+                    <input type="number" id="total-seats"
+                        placeholder="Enter total seats"
+                        min="1" required />
+                </div>
+
+                <button type="submit">Create Event</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="events-section">
+
+            <h2>All Events</h2>
+
+            <div id="events-list">
+                <!-- Events will appear here using JavaScript -->
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
